@@ -1,7 +1,7 @@
 Terms of Use
 ============
 
-Last updated: February 22th, 2025. Permission is hereby granted, free of charge, to any person obtaining a copy of the software, hereinafter referred to as "the software," to use the software, but not to sell or redistribute the software under the same name, subject to the following conditions:
+Last updated: February 22nd, 2025. Permission is hereby granted, free of charge, to any person obtaining a copy of the software, hereinafter referred to as "the software," to use the software, but not to sell or redistribute the software under the same name, subject to the following conditions:
 
 ### Software "As Is"
 
