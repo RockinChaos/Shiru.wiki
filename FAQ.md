@@ -47,12 +47,6 @@ Not really. The underlying source of video are still torrents, which aren't alwa
 
 * * *
 
-### Can I log in with MAL?
-
-No. You can however migrate MAL to AL, [see this guide](https://anilist.co/forum/thread/3393).
-
-* * *
-
 ### Why is anime X not playing?
 
 One of four reasons:
