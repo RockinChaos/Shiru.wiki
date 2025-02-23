@@ -19,7 +19,7 @@ Not at this time, but it's subject to change in the future. The miniplayer provi
 
 ### Can I reduce the upload speed?
 
-No. See above. This app is also meant to seed the torrents the user downloads, if you want freeleech go to some private tracker.
+No. This app is also meant to seed the torrents the user downloads, if you want freeleech go to some private tracker.
 
 * * *
 
