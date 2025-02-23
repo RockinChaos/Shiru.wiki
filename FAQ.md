@@ -23,6 +23,12 @@ No. This app is also meant to seed the torrents the user downloads, if you want 
 
 * * *
 
+### What are these "shiru://" links I am being sent?
+
+These links are designed to be pasted into the app directly, these can open an anime to view, join a Watch Together party, play specific torrents, etc. The reason you get these links instead of a hyperlinked URL is because Shiru is designed to be standalone, not relying on a website to auto-redirect for you.
+
+* * *
+
 ### Does Shiru stream the video or does it store it?
 
 Shiru only stores 1 torrent on your drive, unless Persist Files is enabled in settings. It doesn't stream the content as it also needs to seed the data it downloads to keep the swarm alive. It's important to note that it stores 1 torrent, not 1 video. A single torrent can sometimes consist of many video files, and as such take up a lot of space.
@@ -61,6 +67,8 @@ One of four reasons:
 ### I selected an episode to play, but Shiru plays something else!
 
 Finding desired episodes can sometimes be difficult, if Shiru auto-selects an episode incorrectly you can either disable auto-play torrents in settings to select torrents yourself during episode choosing, or manually find and paste in a .torrent file URL or a magnet URL into Shiru to play a desired episode manually.
+
+If you feel like helping improve the accuracy of Shiru, please open an [issue](https://github.com/RockinChaos/Shiru/issues) and provide details on how to replicate this issue so I can work on fixing the accuracy.
 
 * * *
 
