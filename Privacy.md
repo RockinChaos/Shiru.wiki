@@ -18,7 +18,7 @@ The application interfaces with AniList (accessible at [https://anilist.co/terms
 
 ### Third-Party Service - MyAnimeList
 
-The application interfaces with MyAnimeList (accessible at [https://myanimelist.net/about/terms_of_use](https://myanimelist.net/about/terms_of_use)), a third-party service. Please refer to AniList's privacy policy to understand the protocols governing data management by this service.
+The application interfaces with MyAnimeList (accessible at [https://myanimelist.net/about/terms_of_use](https://myanimelist.net/about/terms_of_use)), a third-party service. Please refer to MyAnimeList's privacy policy to understand the protocols governing data management by this service.
 
 ### Non-Usage and Non-Sharing of User Data
 
