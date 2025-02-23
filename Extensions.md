@@ -1,6 +1,6 @@
 Available Extensions
 ================
-- **aniresourced** - Designed to fetch torrents from animetosho and seadex, this has a **very** high accuracy, though it doesn't always work with sequel anime--batches specifically.
+- **anisearch** (aniresourced) - Designed to fetch torrents from animetosho and seadex, this has a **very** high accuracy, though it doesn't always work with sequel anime--batches specifically.
 - **nyaasearch** - Designed by CrypticWyvern it is designed to fetch torrents from Nyaa and Sukebei (NSFW). This is sometimes a hit or miss depending on the title complexity, you may experience some torrents being fetched that are not related to the anime you are searching for. This is extremely useful for when animetosho is down or if you want to watch hentai from Sukebei.
 
 Did you make an extension for Shiru? Let me know and I'll add it here.
