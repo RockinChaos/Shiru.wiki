@@ -7,7 +7,7 @@ Most commonly asked questions about Shiru and its usage.
 
 ### What extensions are there? How to make extensions?
 
-You can find all information regarding extensions on the [extensions](../extensions/) page.
+You can find all information regarding extensions on the [extensions](https://github.com/RockinChaos/Shiru/wiki/extensions/) page.
 
 * * *
 
