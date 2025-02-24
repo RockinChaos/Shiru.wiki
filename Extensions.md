@@ -26,7 +26,7 @@ No. Shiru is not directly associated with any extensions or sources. It's merely
 
 ### How to install/uninstall extensions?
 
-Inside Settings > Torrent > Extensions you can add extensions by either inputting a full URL such as https://example.website/file.js or if an extension is published on npm packagename and pressing add. This will automatically import all sources the extension provides. You can then uninstall an extension by pressing the remove button next to it.
+Inside Settings > Torrent > Extensions you can add extensions by either inputting a full URL such as `https://example.website/file.js` or if an extension is published on npm packagename and pressing add. This will automatically import all sources the extension provides. You can then uninstall an extension by pressing the remove button next to it.
 
 * * *
 
