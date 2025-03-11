@@ -14,6 +14,7 @@ You can find all information regarding extensions on the [extensions](https://gi
 ### Can I close the miniplayer?
 
 ~~Not at this time, but it's subject to change in the future. The miniplayer provides feedback that something is happening in the background. Closing it would make the user feel like the app is lagging \[because it's maxing out your internet in the background by torrenting\] when nothing is happening.~~
+
 Yes! You can either minimize the player using the [-] button which changes the functionality of the "Now Playing" button to direct you to the player page. Right-clicking this button or press-and-hold on mobile will instead open the now-playing anime details. There will also now be an anime details (eye) button on the player page. 
 
 You can also use the [x] button on the player to completely unload the current torrent which will temporarily hide the miniplayer until the next torrent is loaded.
