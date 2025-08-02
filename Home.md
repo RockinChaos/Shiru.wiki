@@ -1,4 +1,4 @@
-![app](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/web/static/app.webp)
+![app](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/app.webp)
 
 SHIRU
 =====
