@@ -43,6 +43,8 @@ Shiru only stores 1 torrent on your drive, unless Persist Files is enabled in se
 
 No. Shiru does not scan libraries like Plex or Jellyfin. You can however specify Shiru's Torrent Download Location in settings, and if you pick torrents which are already in the selected folder, Shiru will use them without re-download them. Make sure that Persis Files is enabled, or Shiru will delete content that was already watched.
 
+You can also "upload" media to your local Shiru cache by visiting the Torrent Manager and clicking upload then selecting the local media files you wish to play.
+
 * * *
 
 ### Is this safe?
