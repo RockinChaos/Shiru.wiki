@@ -1,6 +1,9 @@
 About Extensions
 ================
 
+> [!IMPORTANT]
+> Shiru does not provide extensions and the maintainers cannot provide you sources. Please do not ask.
+
 Frequently Asked Questions about Extensions.
 
 * * *
