@@ -1,7 +1,7 @@
 Terms of Use
 ============
 
-Last updated: February 22nd, 2025. Permission is hereby granted, free of charge, to any person obtaining a copy of the software, hereinafter referred to as "the software," to use the software, but not to sell or redistribute the software under the same name, subject to the following conditions:
+Last updated: November 5th, 2025. Permission is hereby granted, free of charge, to any person obtaining a copy of the software, hereinafter referred to as "the software," to use the software, but not to sell or redistribute the software under the same name, subject to the following conditions:
 
 ### Software "As Is"
 
@@ -10,6 +10,10 @@ The software is provided "as is," without warranty of any kind, express or impli
 ### Limitation of Liability
 
 In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
+
+### Content Ownership and Responsibility
+
+Shiru does not host, distribute, or provide any media content. It is a bring-your-own-content application designed for managing and playing media that you legally own. Users are responsible for obtaining their own content and for complying with all applicable laws and the terms of service of any third-party services they use.
 
 ### Use at Your Own Risk
 
