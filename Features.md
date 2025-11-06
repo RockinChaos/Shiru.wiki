@@ -3,90 +3,78 @@ Explore, Find, and Dive into the World of Animation.
 
 Embark on a journey through our Anime discovery, where seamless integration and advanced filtering redefine your anime experience. Discover, watch, and dive into animation like never before.
 
-#### Anything you want
+#### Find Anything
 
-Filter anime by name, genre, season, year, format, status.  
-Browse lists, track sequels and more.
+Filter content by name, genre, season, year, format, or status. Browse lists, track sequels, and quickly locate your favorite shows.
 
 ![search](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/search.webp)
 
 #### Track your progress
 
-With a click of a button you can track your watch progress in no time. Streams torrents with, no setup and no manual intervention, without waiting for downloads to finish.
+Keep tabs on your viewing progress effortlessly. Shiru automatically remembers where you left off, so you can jump back in instantly without searching through episodes.
 
 <img src="https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/episodes.webp" width="600">
 
 #### Discover anything
 
-Find new anime, watch trailers, bookmark and share with friends.
+Explore new titles, watch trailers, bookmark favorites, and share with friends. Shiru makes discovery simple and fun.
 
 ![hoverCard](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/hovercard.webp)
 
 #### See whats next
 
-View airing schedules, upcoming releases and the expected release times.
+View upcoming releases and airing schedules, so you never miss a new episode.
 
 ![airingSchedule](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/schedule.webp)
 
-#### Don't miss out on anything
+#### Stay Connected
 
-Browse sequels, prequels and side stories. Track friends  
-and view recommendations.
+Browse sequels, prequels, and side stories. Track what friends are watching and discover recommendations curated from your own library.
 
 ![viewAnime](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/viewanime.webp)
 
 Control Every Frame of Your Viewing Experience.
 ===============================================
 
-From full subtitle support to intuitive keybinds, our platform offers unparalleled control. Immerse yourself in the cinematic experience with Picture-in-Picture, Discord integration, and a suite of features designed to make every frame a masterpiece.
+From full subtitle support to intuitive keybindings, Shiru gives you complete control over playback. Picture-in-Picture, Discord integration, and a host of advanced features make watching your collection a seamless experience.
 
-#### Play any video
+#### Play Any Video
 
-Support for every video format and codec, without worrying  
-about support transcoding or hardware.
+Supports every format and codec, so you don’t have to worry about compatibility or hardware constraints.
 
 ![search](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/videoplayer.webp)
 
-#### Full subtitle integration
+#### Full Subtitle Support
 
-Change subtitles or disable them, even in Picture-in-Picture, with support for any subtitle format, external or embedded.
+Switch subtitles on or off, use external or embedded files, and enjoy Picture-in-Picture without losing track of your content.
 
 ![search](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/subtitles.webp)
 
 #### Watch with friends
 
-Watch anime together with your friends, regardless of where they are or what device they are using.
+Share your viewing experience with friends, no matter where they are or what device they’re using.
 
 ![search](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/w2g.webp)
 
-#### Painlessly simple
+#### Simple and Intuitive
 
-Simple easy to navigate UI, no complex configuration,  
-perfect video playback out of the box.
+Navigate your library with ease. No complex setups or hidden options—just fast, reliable playback out of the box.
 
 ![search](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/simple.webp)
 
-Redefining Your Torrent Experience.
+Customize Your Library Experience
 ===================================
 
-Our platform provides customization options, real-time streaming, and meticulous torrent management. Select your downloads folder, track progress on the seek bar, and immerse yourself in a symphony of features that make torrenting a seamless and personalized journey.
+Manage your content, track progress, and enjoy powerful tools for organizing and playing your legally owned media. Shiru gives you full control over your collection without any external complications
 
-#### Fully automated
+#### Automated Organization
 
-Finds and selects the best releases, for any source without  
-any configuration required.
+Automatically detect content in your library and keep it organized, with no manual intervention.
 
-![search](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/modal.webp)
+#### Local Storage Support
 
-#### Download locally
+Save your content locally to watch anytime, or import existing media from other devices or apps.
 
-Save data locally to watch later, or load existing data and downloads from other apps.
+#### Flexible Source Support
 
-![search](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/downloads.webp)
-
-#### From any source
-
-Add extensions for any source or tracker, with support  
-for community tracker and sources.
-
-![extensions](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/docs/assets/extensions.webp)
+Add custom extensions to integrate your own legally obtained content seamlessly.
