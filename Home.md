@@ -3,46 +3,50 @@
 SHIRU
 =====
 
-Start your journey right here. Right now. Give it a try! Get started by [downloading](https://github.com/RockinChaos/Shiru/releases/latest/) now.
+Start your journey here—right now. Experience your collection like never before! [Download the latest version](https://github.com/RockinChaos/Shiru/releases/latest/) to get started.
+
+> [!IMPORTANT]
+> This application **does not host, distribute, or provide media content**.
+> 
+> Shiru is intended solely as a **personal media library manager** for organizing and playing content that you **legally own**. Please ensure that any media you use with this app is obtained **legally** and that you respect all applicable **copyright laws**.
 
 * * *
 
-Torrenting made simple.
+Your Personal Media Hub
 =======================
 
-Feature-rich yet wonderfully simple. Shiru delivers what you want effortlessly.  
-No complex configurations or high entry barriers — Shiru is perfectly functional out of the box.
+Shiru makes enjoying your media library effortless.
+Organize, track, and play content you legally own—all in one place. No complicated setups, no barriers—just your media, ready to go.
 
-#### Quality meets speed
+#### Quality meets convenience
 
-Stream torrents directly for playback, with no time wasted on looking for torrents or waiting for downloads to finish.
+Play your videos instantly, without waiting or dealing with complex file handling. Shiru handles all the technical work for smooth playback.
 
 #### No expertise required
 
-You don’t need to be a master of torrenting or have a deep understanding of technology, it simply works.
+You don't need to be a tech wizard or media expert. Shiru works out of the box so you can focus on your content, not the setup.
 
-#### Configuration free
+#### Hassle-free setup
 
-No need to look for setup guides, no need to worry about the ideal configuration, it’s perfect out of the box.
+No guides, no tweaks, no configuration headaches. Install, launch, and enjoy your media collection immediately.
 
 * * *
 
-All in one spot.
+Everything in One Place
 ================
 
-Find and download torrents, watch trailers, manage your list, search, browse and discover anime, watch together with friends and more, all in the same interface. No need to open multiple apps, tabs, everything shipped in one package.
+Shiru gives you a unified interface to manage your media: watch trailers, browse your collection, track progress, and more. No need to juggle multiple apps or tabs—everything you need lives here.
 
 * * *
 
-It already does that.
+Feature-rich, Simple, and Secure
 =====================
 
-Feature rich, with a perfect balance of simplicity, with no restrictions, paywalls or tracking. You want it, Shiru does it. No need for multi-layer-deep configuration, complex setup, or high entry levels, Shiru comes perfectly functional out of the box.
+Shiru balances simplicity with powerful features—no paywalls, no tracking, no restrictions, and no ads. Your legally owned content, your way. Everything works out of the box.
 
 * * *
 
-Available everywhere.
+Available Everywhere
 =====================
 
-No need to install different apps for different devices and platforms, effortlessly install on any  
-platform, ensuring a seamless anime experience on any device. Whether you prefer Windows, Linux, Mac, Android and more.
+Shiru works across platforms, from Windows, Linux, and Mac to Android. Enjoy your content seamlessly, wherever you go, on any device.
