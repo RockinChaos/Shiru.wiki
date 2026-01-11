@@ -5,6 +5,8 @@ SHIRU
 
 Start your journey here—right now. Experience your collection like never before! [Download the latest version](https://github.com/RockinChaos/Shiru/releases/latest/) to get started.
 
+Using Flatpak? Grab the [latest release](https://github.com/DarkPhilosophy/shiru-flatpak/releases/latest/).
+
 > [!IMPORTANT]
 > This application **does not host, distribute, or provide media content**.
 > 
