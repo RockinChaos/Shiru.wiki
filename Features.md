@@ -54,8 +54,6 @@ Switch subtitles on or off, use external or embedded files, and enjoy Picture-in
 
 Share your viewing experience with friends, no matter where they are or what device they’re using.
 
-![search](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/w2g.webp)
-
 #### Simple and Intuitive
 
 Navigate your library with ease. No complex setups or hidden options—just fast, reliable playback out of the box.
