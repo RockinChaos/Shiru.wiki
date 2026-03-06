@@ -1,6 +1,10 @@
 <p align="center">
-  A personal anime library manager for watching and tracking your collection in real time.<br/><br/>
-  <a href="https://github.com/RockinChaos/Shiru"><img src="https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/icon.svg" width="50" alt="Shiru"></a><br/>
+  <a href="https://github.com/RockinChaos/Shiru">
+    <img src="https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/icon.svg" width="50" alt="Shiru">
+  </a>
+</p>
+<p align="center">
+  A personal anime library manager for watching and tracking your collection in real time.<br/>
   Lightweight, powerful, and paws-itively fast. No waiting required.<br/><br/>
   <a href="https://github.com/RockinChaos/Shiru/releases/latest/"><img alt="Downloads" src="https://img.shields.io/github/downloads/RockinChaos/Shiru/total?style=flat-square"></a>
   <a href="https://github.com/RockinChaos/Shiru/releases/latest/"><img alt="Latest Release" src="https://img.shields.io/github/v/release/RockinChaos/Shiru?style=flat-square"></a>
