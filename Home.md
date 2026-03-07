@@ -21,7 +21,7 @@ Shiru integrates with **AniList** and **MyAnimeList**, giving you a unified plac
 - 🐧 Linux
 - 🍎 macOS (Apple Silicon & Intel)
 - 📱 Android 7.0+ (Nougat)
-- 📺 Android TV 7.0+ *(remote navigation is a work in progress, mouse, keyboard, or touch recommended)*
+- 📺 Android TV 7.0+ *(remote navigation is a work in progress; mouse, keyboard, or touch recommended)*
 
 ## ✨ Key Features at a Glance
 
