@@ -23,7 +23,7 @@ Keep tabs on your watch progress effortlessly. Shiru automatically remembers whe
 
 Explore new titles, watch trailers directly in the app, set favorites, add to your lists, and browse recommendations and related series. Image search lets you identify anime by picture when you can't remember the title.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/hovercard.webp" width="400">
+<img src="https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/hovercard.webp" width="300">
 
 <br clear="right">
 
@@ -34,7 +34,7 @@ View upcoming releases and airing schedules so you never miss a new episode. The
 
 ### Stay Connected
 
-<img src="https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/viewanime.webp" align="right" width="600">
+<img src="https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/viewanime.webp" align="right" width="500">
 
 Browse sequels, prequels, and side stories organized by release year. View recommendations and explore related entries you might have missed with the **Sequels You Missed** and **Stories You Missed** home sections. Jump directly between related entries from the anime details view, making it easy to continue a series without ever losing your place.
 
