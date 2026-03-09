@@ -167,24 +167,26 @@ Accessible from the player via the `H` keybind, the file manager lets you:
 
 All keybinds are fully customizable via drag-and-drop in the keybinds UI (`` ` ``). Changes take effect immediately.
 
-| Key | Action |
-|-----|--------|
-| `S` | Skip opening (seek forward 90s) |
-| `R` | Seek backwards 90s |
-| `→` / `←` | Seek forward / backward 2 seconds |
-| `↑` / `↓` | Increase / decrease volume |
-| `M` | Mute |
-| `C` | Cycle subtitle tracks |
-| `F` | Toggle fullscreen |
-| `P` | Toggle Picture-in-Picture |
-| `N` / `B` | Next / previous episode or file |
-| `O` | View anime details |
-| `V` | Toggle volume limit boost |
+| Key | Action                             |
+|-----|------------------------------------|
+| `S` | Skip opening (seek forward 90s)    |
+| `R` | Seek backwards 90s                 |
+| `→` / `←` | Seek forward / backward 2 seconds  |
+| `↑` / `↓` / `Scroll` | Increase / decrease volume         |
+| `M` | Mute                               |
+| `C` | Cycle subtitle tracks              |
+| `F` | Toggle fullscreen                  |
+| `P` | Toggle Picture-in-Picture          |
+| `N` / `B` | Next / previous episode or file    |
+| `O` | View anime details                 |
+| `V` | Toggle volume limit boost          |
 | `[` / `]` | Increase / decrease playback speed |
-| `\` | Reset playback speed |
-| `I` | Show video stats |
-| `H` | Open file manager |
-| `` ` `` | Open keybinds editor |
+| `\` | Reset playback speed               |
+| `I` | Show video stats                   |
+| `H` | Open file manager                  |
+| `,` / `Shift+,` | Subtitle delay -0.1s / -1.0s       |
+| `.` / `Shift+.` | Subtitle delay +0.1s / +1.0s       |
+| `` ` `` | Open keybinds editor               |
 
 ## 📱 Mobile (Android)
 
