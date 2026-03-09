@@ -29,6 +29,8 @@ Yes. Extensions can be toggled on or off individually from `Settings > Extension
 
 Navigate to `Settings > Extensions > Sources` to manage your extension sources.
 
+![dummyextension](https://github.com/RockinChaos/Shiru/blob/master/.github/docs/assets/dummyextension.webp)
+
 A source entry points to an `index.json` manifest that describes one or more extensions. It can be added in three ways:
 
 - **Direct URL** - provide a full URL to an `index.json`, e.g. `https://example.com/index.json`
@@ -75,6 +77,8 @@ An extension source consists of three parts:
 You can specify a direct file path to your `index.json` instead of a URL during development. This lets you verify changes without hosting the extension remotely.
 
 You can also load the official, fully functional reference extension via `gh:RockinChaos/Shiru/extensions`. It generates dummy results based on query parameters and is useful for understanding how extensions work end-to-end.
+
+![dummysource](https://github.com/RockinChaos/Shiru/blob/master/.github/docs/assets/extensionsource.webp)
 
 ### Hosting on the Web
 
