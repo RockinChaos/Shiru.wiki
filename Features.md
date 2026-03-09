@@ -15,7 +15,7 @@ Results from your own watch lists are handled locally with fuzzy search support,
 
 ### Track Your Progress
 
-<img src="https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/episodes.webp" align="right" width="550">
+<img src="https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/episodelist.webp" align="right" width="550">
 
 Keep tabs on your watch progress effortlessly. Shiru automatically remembers where you left off and resumes playback from the correct episode. Completed episodes are dimmed in feeds so you can quickly identify what you have and haven't watched.
 
@@ -23,7 +23,7 @@ Keep tabs on your watch progress effortlessly. Shiru automatically remembers whe
 
 Explore new titles, watch trailers directly in the app, set favorites, add to your lists, and browse recommendations and related series. Image search lets you identify anime by picture when you can't remember the title.
 
-<img src="https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/hovercard.webp" width="300">
+<img src="https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/previewcard.webp" width="300">
 
 <br clear="right">
 
@@ -121,7 +121,7 @@ Out of the box, Shiru plays files you already have locally. Extensions unlock ad
 
 ## 🎬 Video Playback
 
-![videoplayer](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/videoplayer.webp)
+![videoplayer](https://raw.githubusercontent.com/RockinChaos/Shiru/refs/heads/master/.github/docs/assets/player.webp)
 
 ### Playback
 - Near-instant local file playback with no transcoding or compression
