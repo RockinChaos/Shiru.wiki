@@ -47,6 +47,9 @@ A source entry points to an `index.json` manifest that describes one or more ext
 
 Shiru will automatically import all extensions the source provides (when the source manifest is not set as an extension repository), but you can individually disable extensions you do not want.
 
+> [!NOTE]
+> Extensions tagged as NSFW will not function or be visible to you unless `Settings > Interface > Adult Content` is set to `Adult` or `Hentai`.
+
 ### Extension Repositories
 
 A single source can provide multiple extensions via an `index.json` that contains an array of entries, each with its own `main` path pointing to an extension source. This is useful for adding a repository of extensions that adds an `Available Sources` dropdown under the sources tab. You can then easily add which sources you want from the repository. The `index.json` that defines a repository would be as follows:
