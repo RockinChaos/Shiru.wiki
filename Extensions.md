@@ -25,6 +25,14 @@ No. Shiru is not directly associated with any extensions or sources. It is solel
 
 Yes. Extensions can be toggled on or off individually from `Settings > Extensions`. Disabled extensions will not be queried, but are validated and remain added for easy re-enabling later.
 
+### Why does Shiru have no working sources after a fresh install or reset?
+
+A clean install does not include any extension sources by default. You will need to add an extension source manually via `Settings > Extensions > Sources`.
+
+### Why is Shiru showing extension errors even after a reinstall?
+
+Extension errors such as *"Initialization has failed"*, *"Failed to load extension"*, *"Validation has failed"*, or *"The content source appears to be unreachable"* usually mean the extension source itself is broken or unreachable, not that Shiru is broken. External extension repositories can go down or break independently of Shiru.
+
 ## ⚙️ Adding & Managing Extensions
 
 Navigate to `Settings > Extensions > Sources` to manage your extension sources.
@@ -55,6 +63,45 @@ A single source can provide multiple extensions via an `index.json` that contain
 ```
 
 Adding `gh:username/repo` as a source will automatically import all sources defined in that repository's `index.json` but will not download the extensions in each source; you must manually click to add the source extensions.
+
+## 🛠️ Recovery & Troubleshooting
+
+### Fresh Install or Reset, No Sources Available
+
+A clean or reset Shiru install will have no extension sources configured. The app will not search for or find results until at least one source is added. To get started, navigate to `Settings > Extensions > Sources` and add a source using one of the supported formats (Direct URL, `gh:`, or `npm:`).
+
+### External Sources Can Break Independently
+
+Extension repositories and proxies are third-party and can go down or break at any time, independently of Shiru itself. If you see errors like *"Initialization has failed"*, *"Failed to load extension"*, *"Validation has failed"*, or *"The content source appears to be unreachable"*, the problem is likely the source, not Shiru.
+
+### Where Extension State Is Stored
+
+Extension and source configuration are persisted in **IndexedDB**, not a plain JSON file. The relevant location is:
+
+- **Database:** `default` or your AniList/MyAnimeList user ID if logged in
+- **Object store:** `general`
+- **Key:** `settings`
+
+Relevant settings keys within that record: `sourcesNew`, `extensionsNew`, and `extensionSources`.
+- **sourcesNew:**  This is where each extension source manifest is stored.
+- **extensionsNew:** This is where each extensions enabled state is stored, and if any settings are specified for the extension.
+- **extensionSources:** This is where each repository source manifest is stored.
+
+### Safe Reset Path
+
+If you need to fully reset Shiru's state:
+
+1. Close Shiru completely.
+2. Delete the Shiru data directory for your platform:
+   - **Windows:** `%APPDATA%\Shiru`
+   - **Linux:** `~/.config/Shiru`
+   - **macOS:** `~/Library/Application Support/Shiru`
+   - **Android:** Go to `Settings > Apps > Shiru` and tap **Clear Data**.
+3. Start Shiru again; it will recreate a clean data directory.
+4. Re-add your extension sources via `Settings > Extensions > Sources`.
+
+> [!WARNING]
+> This is a destructive reset and is not always needed. Try resetting your caches and settings via `Settings > App` first. Any configured sources will need to be re-added manually.
 
 ## 🔧 Developing Extensions
 
@@ -125,7 +172,7 @@ The `icon` field accepts either a raw base64-encoded image string (without the `
 | `update` | `string` | Path to the manifest used for update checks. Supports `gh:` and `npm:` prefixes |
 | `nsfw` | `boolean?` | Set to `true` if the source may return NSFW results e.g. Hentai |
 | `unregulated` | `boolean?` | Set to `true` if the source allows anonymous or unregistered uploads, which increases security risk |
-| `type` | `'torrent'?` | Source type. Currently only `torrent` is supported |
+| `type` | `'torrent'` | Source type. Currently only `torrent` is supported |
 | `speed` | `'fast' \| 'moderate' \| 'slow'?` | Estimated average fetch speed across various user locations. Do not factor in your own location |
 | `accuracy` | `'high' \| 'medium' \| 'low'?` | Likelihood that results match the requested series. Use `high` only for guaranteed matches |
 | `regions` | `ServerLocations[]?` | ISO 3166-1 alpha-2 country codes representing the server node locations |
