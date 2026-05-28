@@ -77,6 +77,8 @@ A clean or reset Shiru install will have no extension sources configured. The ap
 
 Extension repositories and proxies are third-party and can go down or break at any time, independently of Shiru itself. If you see errors like *"Initialization has failed"*, *"Failed to load extension"*, *"Validation has failed"*, or *"The content source appears to be unreachable"*, the problem is likely the source, not Shiru.
 
+You can view the failed extension via `Settings > Extensions` and click or tap the red triangle to reattempt validation, disabling and re-enabling the extension will also have the same effect.
+
 ### Where Extension State Is Stored
 
 Extension and source configuration are persisted in **IndexedDB**, not a plain JSON file. The relevant location is:
