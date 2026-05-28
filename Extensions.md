@@ -203,10 +203,17 @@ The `options` object is passed to `single`, `batch`, and `movie` as the first pa
 | `imdbAid` | `string?` | IMDB ID, not always present |
 | `mvdbAid` | `number?` | TheMovieDB ID, not always present |
 | `titles` | `string[]` | All known titles and alternative titles for the anime |
+| `season` | `number?` | Season number derived from episode mapping data, not always present |
 | `episode` | `number?` | Episode number to search for, not present for movies |
+| `beforeSeason` | `number?` | The season number that was aired after this "season", not always present |
+| `afterSeason` | `number?` | The season number that was aired before this "season", not always present |
+| `absoluteEpisode` | `number?` | Absolute episode number across all seasons, falls back to mapped episode number, not always present |
+| `beforeEpisode` | `number?` | The episode number that was aired after this "episode", not always present |
+| `afterEpisode` | `number?` | The episode number that was aired before this "episode", not always present |
 | `episodeCount` | `number?` | Total episode count, not always present |
 | `resolution` | `'2160' \| '1080' \| '720' \| '540' \| '480' \| ''` | Preferred video resolution. An empty string means any |
 | `exclusions` | `string[]` | Keywords to exclude, such as unsupported codecs. Empty when an external player is enabled |
+| `isAndroid` | `boolean` | Whether the client is running on Android, which may affect supported formats or behavior |
 
 > [!NOTE]
 > Mapping fields such as `anidbAid`, `anidbEid`, `tvdbAid`, `tvdbEid`, `imdbAid`, and `mvdbAid` significantly improve search accuracy when available. It is recommended to make use of them wherever possible.
