@@ -75,7 +75,6 @@ macOS now has full codec support for both Apple Silicon (arm64) and Intel (x64),
 ## 🔗 Quick Links
 
 - [⬇️ Download Latest Release](https://github.com/RockinChaos/Shiru/releases/latest/)
-- [📦 Download Latest Flatpak](https://github.com/DarkPhilosophy/shiru-flatpak/releases/latest/)
 - [🐛 Report a Bug](https://github.com/RockinChaos/Shiru/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug)
 - [✨ Request a Feature](https://github.com/RockinChaos/Shiru/issues?q=is%3Aissue%20state%3Aopen%20label%3Aenhancement)
 - [📜 License (GPLv3)](https://github.com/RockinChaos/Shiru/blob/master/LICENSE)
